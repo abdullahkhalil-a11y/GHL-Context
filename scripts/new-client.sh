@@ -23,6 +23,18 @@ if [ -e "$DEST" ]; then
   exit 1
 fi
 
+AGDIR="$ROOT/clients/$(slug "$AGENCY")"
+if [ ! -f "$AGDIR/AGENCY.md" ]; then
+  mkdir -p "$AGDIR"
+  sed "s|{{AGENCY}}|$AGENCY|g" "$ROOT/_template_agency/AGENCY.md" > "$AGDIR/AGENCY.md"
+  echo "Created $AGDIR/AGENCY.md (new agency)"
+fi
+INDEX="$ROOT/clients/INDEX.md"
+if [ ! -f "$INDEX" ]; then
+  printf '# Client index\n\n| Agency | Sub-account | Location ID | Folder | Status | Last worked |\n|---|---|---|---|---|---|\n' > "$INDEX"
+fi
+echo "| $AGENCY | $SUB | $LOC | clients/$(slug "$AGENCY")/$(slug "$SUB")/ | New | $DATE |" >> "$INDEX"
+
 mkdir -p "$DEST"
 cp -R "$ROOT/_template/." "$DEST/"
 
@@ -38,7 +50,7 @@ find "$DEST" -type f -name '*.md' | while read -r f; do
 done
 
 # So Claude Code picks up the rules too
-echo "See AGENTS.md in this folder — read it before doing anything." > "$DEST/CLAUDE.md"
+echo "See AGENTS.md in this folder (and ../AGENCY.md) — read them before doing anything." > "$DEST/CLAUDE.md"
 
 echo "Created $DEST"
 echo "Next: open prompts/ and use new-project.md or onboard-existing.md"

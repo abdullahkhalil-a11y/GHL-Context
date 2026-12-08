@@ -1,6 +1,7 @@
 # {{SUBACCOUNT_NAME}} ({{AGENCY}})
 
-> **Agent: read this whole file before you do anything in this sub-account.**
+> **Agent: read this whole file, then `../AGENCY.md`, before doing anything.**
+> If the two conflict, this file wins for this sub-account.
 
 ## Quick facts
 | | |

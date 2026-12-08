@@ -24,7 +24,11 @@ Use `prompts/session.md`. The agent reads the pack, does the work, and updates t
 
 ## Structure
 ```
-_template/          copied for each new client
+_template/          copied for each new sub-account
+_template_agency/   AGENCY.md for each new agency
+clients/INDEX.md    every agency + sub-account
+clients/<agency>/AGENCY.md          shared rules for that agency
+clients/<agency>/OPEN-QUESTIONS.md  unanswered (?) items
 clients/<agency>/<subaccount>/
   AGENTS.md         read-first rules + quick facts   (CLAUDE.md points here)
   map.md            how everything connects

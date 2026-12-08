@@ -1,0 +1,44 @@
+# Open questions — Royal Review
+
+_Answer inline, then fix the matching `(?)` lines in the files and delete the question._
+
+1. What's the agency owner's name (our client), for the contacts tables?
+   - **Answer:** 
+2. Do The Poop Fairies and Puppers Scoop Squad each have their own Royal Review sub-account? If so, what are their location IDs?
+   - **Answer:** 
+3. Which sub-account actually holds "HomeFlow: New Website/Webhook Lead Created": HomeFlow Assistant (Development), where it was found on 25 Nov, or HomeFlow Suite, where the 30 Nov test contact showed up? Should HomeFlow Assistant (Development) get its own folder?
+   - **Answer:** 
+4. What exact payload keys does that workflow expect for name and email?
+   - **Answer:** 
+5. Which GHL contact fields store number of dogs and clean-up frequency? Is there any pipeline, stage or calendar after the "new lead (via homeflow)" tag?
+   - **Answer:** 
+6. What are the exact names of the online-quote custom fields (line items, total cost, "Send Web Quote", price per number of dogs)?
+   - **Answer:** 
+7. When someone signs up through a Sweep & Go form, do the S&G snapshot workflows push them into the scooper's GHL sub-account?
+   - **Answer:** 
+8. Who owns the support@homeflowsuite.com inbox, and can you read it (for example, the forwarded S&G email)?
+   - **Answer:** 
+9. Who is Brent, mentioned by the Puppers owner?
+   - **Answer:** 
+10. Is <name>-265b37.ingress-<region>.ewp.live a real naming pattern for EasyWP demos, or just how these two came out?
+   - **Answer:** 
+11. Did you send the client the playbook PDF, kit zip and message? Did HomeFlow-Website-Kit.zip actually save to Downloads?
+   - **Answer:** 
+12. Were the GHL test contact "Webhook Test" and the PF demo's test form entries deleted?
+   - **Answer:** 
+13. Are the VA-3857 hours logged in SmartyPM?
+   - **Answer:** 
+14. When and where did the client say not to buy anything for the website forms?
+   - **Answer:** 
+15. Has the client sent the new task number for The Poop Fairies' full build?
+   - **Answer:** 
+16. On the PF demo, where should the Lead Sender webhook point now: the HomeFlow workflow (the test setup) or her own sub-account?
+   - **Answer:** 
+17. Has The Poop Fairies picked the original Home or Version 2? Have her original photos arrived? Is her real domain known?
+   - **Answer:** 
+18. Puppers: what's their Sweep & Go register page URL? Was our developer email added to Puppers' own S&G account? Which site does the S&G "update plugins" email name?
+   - **Answer:** 
+19. Puppers: which other towns get city pages, and was the 4 Dec reply (photos, Southport, towns, tag) sent?
+   - **Answer:** 
+20. Puppers domain: does the client buy it through GHL, as the task transcript says, or elsewhere and then connect it to EasyWP?
+   - **Answer:** 
