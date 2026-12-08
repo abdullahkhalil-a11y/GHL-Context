@@ -56,7 +56,7 @@
 - Notes: estimate 3.5–9 h, Standard plan. Scope v1 approved 24 Nov.
 - Status: done (playbook 2026-12-08)
 
-## R-000 · date ? · No paid form plugins
-- Source: chat (?)
-- Asked: the client doesn't want us or the team to buy anything for the website forms.
+## R-000 · 2026-11-27 · No paid form plugins (our choice, not a client rule)
+- Source: VA-3857 chat. On 27 Nov Abdullah said the free version covers the needs, "no need to purchase anything right now". On 30 Nov the client said they'll buy their own Fluent Forms Pro.
+- Asked: nothing. The client never banned purchases; they will buy Pro for the Scooping R Us form.
 - Status: done (Lead Sender built)

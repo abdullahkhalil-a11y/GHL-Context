@@ -15,6 +15,23 @@ GoHighLevel agency, white-labelled at app.royalreview.io. Our client is the agen
 
 No Slack channels have been mentioned.
 
+**SmartyPM facts (verified 8 Dec from the tickets; full redacted copies in `sources/`):**
+- Agency code 50091775077288.
+- Sub-account IDs: HomeFlow Suite `wU0QPFEzdTl7CpndxylS` (VA-3857), Puppers Scoop Squad `5dC6NKkVPbTetErtl5Q2` (VA-4035).
+- Communication preference "Balanced": no reply within 1 business day counts as approved.
+- Team hours: Mon–Fri 9–5 Central.
+- Brent Winterton made the client's EasyWP Loom and is likely the HomeFlow owner or partner (?).
+- Login locations, never the values:
+  - WordPress `thehelpdeskteam`: one shared password for every WP site, including scoopingrus.com. Posted in VA-3857 on 27 Nov 12:35 AM and again 2 Dec 8:13 PM. The client allows changing it.
+  - S&G App Store + Developer account `support@homeflowsuite.com`: posted in VA-3857 on 1 Dec 5:49 AM.
+  - $0 gift card: posted in VA-3857 on 1 Dec 5:52 AM.
+- Reference inputs:
+  - Master prompt Google Doc https://docs.google.com/document/d/1pQiT6zIEKejuAQtRHwuZdffhrP8tC-OWmGQPgR4ekY4/edit
+  - YouTube https://www.youtube.com/watch?v=aFoNoOksvp0
+  - Looms: EasyWP method `37ba61bc…`, S&G plugin install `b1505c4a…` and `c5ac164e…`
+- To keep visitors on-site for S&G pricing/sign-up, the scooper needs the S&G **POOfessional** plan.
+- How to re-pull a ticket: `../../SMARTYPM-EXTRACTION.md`.
+
 ## Account facts (checked 24–25 Nov 2026, read-only)
 - 59 sub-accounts. Most are scooper businesses (e.g. Rocky Mountain Pooper Scoopers, Lawn Scoopers, Scoop Pros Las Vegas). Each scooper client has its own sub-account.
 - Other notable sub-accounts: "HomeFlow Suite" (HomeFlow's own business), "HomeFlow Assistant (Development)", "Sweep and Go", "Review Harvest (Automation for Clients)".
