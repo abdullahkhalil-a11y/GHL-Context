@@ -1,0 +1,29 @@
+# Status — JJ Cleaning LLC
+
+_Last updated: 2026-12-08_
+
+## In progress
+- [ ] Live test on the real number: a call to 404-447-7749 that Paulo lets ring out to Maya; Paulo should get the text + email. Mark didn't understand the 8 Dec ask; clarification reply drafted 8 Dec.
+- [ ] Andre connects crew calendars, starting with Crew Joseph, using the Dec 2 steps.
+
+## To do
+- [ ] Create the last 2 crew users once Mark sends the names.
+- [ ] Commercial invoice reminders once contacts arrive.
+- [ ] Run the PASS/FAIL go-live checklist (close-out plan) and the Paulo/Andre walkthrough.
+- [ ] Controlled import of ~400 existing customers (status ?).
+- [ ] Decide on porting 404-447-7749 vs keeping forwarding (?).
+- [ ] First KHL/inventory sync of this sub-account.
+
+## Blocked / waiting on client
+- [ ] Names of crews 6 and 7 — waiting for Mark.
+- [ ] Contact email or phone for each of the 25 commercial properties (list sent 20 Nov) — waiting for Mark.
+- [ ] Test-call time from Mark/Paulo.
+
+## Done
+- [x] 2026-08-25 — Audit report delivered (JJ_Cleaning_Audit.docx).
+- [x] 2026-10-10 — Transfer line 478-500-3090 bought, assigned to Paulo, set as Maya's transfer number.
+- [x] 2026-11-12 — Fixed "Maya answers her own transfer" (removed 404 from Business Phone).
+- [x] 2026-11-16 — Press-a-key step off, voicemail greeting added, transfer tested one-tap.
+- [x] 2026-12-02 — W23/W24 confirmed published; W13 "How to pay" link removed from 4 texts; Paulo alert text fixed; "JJ Cleaning Request" and "Test" calendars deleted; 5 crew users created.
+- [x] 2026-12-08 — Residential unpaid reminders live and tested (per Abdullah's message to Mark). Forwarding set up on Mark's side.
+- [x] 2026-12-08 — Context pack created.
