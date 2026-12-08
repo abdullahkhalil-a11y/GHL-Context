@@ -19,10 +19,11 @@ _Updated 2026-12-08_
 ## To do
 - Install S&G Core + Client Onboarding, connect the Puppers location, add the zip form to Get a Quote and Home (no test submits).
 - More city pages once the client names the towns.
-- Rank Math meta for Southport; fix About hero crop; unique photos for Deodorizing / Dog Parks.
+- Rank Math meta for Southport: blocked. Rank Math pages say "not allowed" even for our Administrator user, and the editor has no Rank Math panel (?). (About hero focal point set 50%/45%, Dog Parks hero swapped to media 46 Gristle: done 8 Dec.)
 - Domain-purchase instructions for the client; launch checks (SSL, forms, links, desktop + mobile, speed); client sign-off.
 - (4 Dec reply: sent, 10:04 PM. Towns still unanswered.)
 
 ## Blocked
+- **Sweep & Go Core ZIP:** Core isn't on WordPress.org. The App Store emails the download link to support@homeflowsuite.com, which we can't read. **Asked on VA-4035, 8 Dec 11:12 PM + follow-up; waiting for the client.** Fallback if it drags on: copy Core from the PF demo with a download-plugin helper (user said wait for now). Then use Core licence #6 (unbound, see CREDENTIALS.md), install Client Onboarding via Core → Add-ons (needs a new $0 CO licence for this domain), and connect via Core → Locations.
 - S&G licences: Abdullah must get 2 free licences for the demo domain in the App Store ($0 gift card checkout) and pass on the plugin files/keys.
 - Town list from the client.

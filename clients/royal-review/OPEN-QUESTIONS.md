@@ -3,7 +3,7 @@
 _Answer inline, then fix the matching `(?)` lines in the files and delete the question._
 
 1. What's the agency owner's name (our client), for the contacts tables?
-   - **Answer:** 
+   - **Answer:** Very likely **Brent Winterton** (agency/HomeFlow owner). He recorded the 26 Nov EasyWP Loom, in which he says he made the temporary site for a client whose site was shut down suddenly; that's Puppers. Confirm.
 2. Do The Poop Fairies and Puppers Scoop Squad each have their own Royal Review sub-account? If so, what are their location IDs?
    - **Answer:** Partly (SmartyPM task metadata, 8 Dec): Puppers Scoop Squad = locationId `5dC6NKkVPbTetErtl5Q2`; HomeFlow Suite = `wU0QPFEzdTl7CpndxylS`; agency code 50091775077288. Poop Fairies' sub-account still unknown (her new task will show it).
 3. Which sub-account actually holds "HomeFlow: New Website/Webhook Lead Created": HomeFlow Assistant (Development), where it was found on 25 Nov, or HomeFlow Suite, where the 30 Nov test contact showed up? Should HomeFlow Assistant (Development) get its own folder?
@@ -19,7 +19,7 @@ _Answer inline, then fix the matching `(?)` lines in the files and delete the qu
 8. Who owns the support@homeflowsuite.com inbox, and can you read it (for example, the forwarded S&G email)?
    - **Answer:** 
 9. Who is Brent, mentioned by the Puppers owner?
-   - **Answer:** Likely Brent Winterton: author of the client's 26 Nov Loom ("Rapid Client Website Rebuild Using AI", the EasyWP + ChatGPT method). The person typing in SmartyPM refers to him in the third person, so he's probably the HomeFlow owner/partner, not the chat poster. Confirm.
+   - **Answer:** Brent Winterton = the agency owner (see Q1). In VA-4035 the person posting as "Client" is the **Puppers owner**: their family photos, their dog Gristle, their S&G email, and "Brent asked that I add support@...". Brent passed them the task number on 3 Dec.
 10. Is <name>-265b37.ingress-<region>.ewp.live a real naming pattern for EasyWP demos, or just how these two came out?
    - **Answer:** 
 11. Did you send the client the playbook PDF, kit zip and message? Did HomeFlow-Website-Kit.zip actually save to Downloads?
@@ -37,7 +37,7 @@ _Answer inline, then fix the matching `(?)` lines in the files and delete the qu
 17. Has The Poop Fairies picked the original Home or Version 2? Have her original photos arrived? Is her real domain known?
    - **Answer:** 
 18. Puppers: what's their Sweep & Go register page URL? Was our developer email added to Puppers' own S&G account? Which site does the S&G "update plugins" email name?
-   - **Answer:** 
+   - **Answer:** Partly: the Puppers owner added support@homeflowsuite.com as Staff (Developer) in **their own** S&G account on 8 Dec, so the Puppers location can now be connected. The S&G "update plugins" email went to the Puppers owner, so it most likely refers to plugins on the live puppersscoopsquad.com (Brent's site; we have no login). Register URL still unknown.
 19. Puppers: which other towns get city pages, and was the 4 Dec reply (photos, Southport, towns, tag) sent?
    - **Answer:** The 4 Dec reply WAS sent (VA-4035, 10:04 PM: photos, Southport, town list question, Google tag). The client hasn't named towns yet.
 20. Puppers domain: does the client buy it through GHL, as the task transcript says, or elsewhere and then connect it to EasyWP?

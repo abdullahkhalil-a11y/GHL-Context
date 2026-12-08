@@ -5,13 +5,13 @@ GoHighLevel agency, white-labelled at app.royalreview.io. Our client is the agen
 ## Contacts and channels
 | Who | Role | Channel |
 |---|---|---|
-| Agency owner (name ?) | Our client. Runs every HomeFlow task and every site | SmartyPM task chat (VA-3857, VA-4035) |
+| Brent Winterton (very likely) | Agency/HomeFlow owner, our client. Posts in VA-3857 | SmartyPM VA-3857 |
+| Puppers Scoop Squad owner (name ?) | End client. Posts as "Client" in VA-4035 (their sub-account) | SmartyPM VA-4035 |
 | support@homeflowsuite.com | Our Sweep & Go developer account + Sweep & Go App Store login. Added as Staff (Developer) in scooper S&G accounts | Email inbox owned by HomeFlow (?) |
 | Abdullah Khalil | Assigned VA (requested by name on VA-4035) | SmartyPM |
 | Muhammad Umer Ramzan | Submitted scope v1 on both tasks | SmartyPM |
 | Umer Mehmood | Posted progress updates on VA-4035 | SmartyPM |
 | Projects Team (bot) | Intake/estimates; works Mon–Fri 9–5 Central | SmartyPM |
-| Brent (?) | Mentioned by the Puppers owner (city pages for SEO); role unknown | — |
 
 No Slack channels have been mentioned.
 
@@ -20,7 +20,7 @@ No Slack channels have been mentioned.
 - Sub-account IDs: HomeFlow Suite `wU0QPFEzdTl7CpndxylS` (VA-3857), Puppers Scoop Squad `5dC6NKkVPbTetErtl5Q2` (VA-4035).
 - Communication preference "Balanced": no reply within 1 business day counts as approved.
 - Team hours: Mon–Fri 9–5 Central.
-- Brent Winterton made the client's EasyWP Loom and is likely the HomeFlow owner or partner (?).
+- Per-client tasks (VA-4035, and the coming PF task) live in the scooper's own sub-account, so the **scooper** posts there, not Brent. Write those replies for a business owner: no HomeFlow internals.
 - Login locations, never the values:
   - WordPress `thehelpdeskteam`: one shared password for every WP site, including scoopingrus.com. Posted in VA-3857 on 27 Nov 12:35 AM and again 2 Dec 8:13 PM. The client allows changing it.
   - S&G App Store + Developer account `support@homeflowsuite.com`: posted in VA-3857 on 1 Dec 5:49 AM.
@@ -65,7 +65,7 @@ No Slack channels have been mentioned.
 - Don't change Sweep & Go settings or a client's GHL workflows; adapt our side (e.g. the Lead Sender field names) instead.
 - Test leads into "HomeFlow: New Website/Webhook Lead Created" start "Initiate AI Lead Conversion" (may text/email the contact) and cost a few cents. Ask first; use obviously fake details; delete after.
 - Scooping R Us (scoopingrus.com) is read-only reference. Never edit it.
-- No passwords, licence keys, card numbers or webhook URLs in files, playbooks or messages. Logins live in the SmartyPM chat / Abdullah's password manager.
+- All logins, keys and card details go in `CREDENTIALS.md` in this folder (git-ignored, local only). Add new ones there as soon as they're posted. Never put them in any other file, the playbook or messages, and never commit or push them.
 - Don't type card details or passwords for the VA; the VA does the $0 App Store checkout in person.
 - Don't buy plugins for forms; the client buys any Fluent Forms Pro licence.
 - Don't state a review count unless it's over 100; say "5-star rating".

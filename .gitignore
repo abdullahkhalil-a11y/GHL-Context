@@ -1,0 +1,4 @@
+# Local credential files: kept in the repo folder, never committed or pushed
+CREDENTIALS.md
+**/CREDENTIALS.md
+*.local.md

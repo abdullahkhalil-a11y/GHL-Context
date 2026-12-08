@@ -29,6 +29,7 @@ _template_agency/   AGENCY.md for each new agency
 clients/INDEX.md    every agency + sub-account
 clients/<agency>/AGENCY.md          shared rules for that agency
 clients/<agency>/OPEN-QUESTIONS.md  unanswered (?) items
+clients/<agency>/CREDENTIALS.md     logins/keys: LOCAL ONLY, git-ignored, never pushed
 clients/<agency>/<subaccount>/
   AGENTS.md         read-first rules + quick facts   (CLAUDE.md points here)
   map.md            how everything connects
