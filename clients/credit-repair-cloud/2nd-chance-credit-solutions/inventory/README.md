@@ -17,4 +17,4 @@ Each file starts with: `_Synced: YYYY-MM-DD HH:MM from location XyS1SCXGjuArFdmE
 
 Keep it to one row per item. For full detail on a workflow, read it live (`read_workflow`) instead of storing its JSON here.
 
-**Not synced yet (2026-12-08).** First job for a new session: run the sync above and fill these files.
+**First fill: 2026-12-08 21:52 UTC** (workflows, AI agents, pipelines, forms/calendars, tags). Fields/values/templates not listed yet. Re-sync before changing anything.

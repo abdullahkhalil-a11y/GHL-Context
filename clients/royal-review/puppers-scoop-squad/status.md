@@ -1,5 +1,5 @@
 # Puppers Scoop Squad: status (VA-4035)
-_Updated 2026-12-08_
+_Updated 2026-12-09_
 
 ## Done
 - Demo set up (permalinks, defaults trashed, Fluent Forms, Rank Math, Importer), theme copied from PF, 13 pages + 1 post, logo and palette from their site (3 Dec).
@@ -8,8 +8,11 @@ _Updated 2026-12-08_
 ## In progress
 - Sweep & Go plugin on the Quote page (definition of done).
 
-## Reply owed (verified from VA-4035 chat, 8 Dec)
-- **The client's 8 Dec 7:57 PM question hasn't been answered:** "Are you able to update the Sweep&Go plugins". The S&G email was forwarded to support@homeflowsuite.com at 8:00 PM; read it to find which site it names.
+## Contacts
+- Main contact: **Stephen** (owner). Backend/access/settings questions go to Brent (in VA-3857), not Stephen.
+
+## Reply owed (VA-4035, 9 Dec)
+- Acknowledge the towns + photo choice once the pages are up. The S&G question is now answered by Brent (only the new site matters).
 
 ## Check against approved scope
 - Scope v1 (approved 3 Dec) was 5 design mockups by Muhammad Umer Ramzan: Home, About Us, Our Services, Contact, The Scoop (blog), with a cream/navy/teal palette and the "Let us scoop. You go play." CTA band. The demo uses navy/blue/gold taken from their site. Confirm the client is happy with the demo over the mockups, or bring the mockups' sections/copy into it. Sources: `sources/VA-4035.md`.
@@ -17,13 +20,12 @@ _Updated 2026-12-08_
 - Hermes (Viktor) asked internally on 3 Dec whether the new site replaces the live puppersscoopsquad.com. That was never answered in the chat, though the client's Dec 2 message in VA-3857 says "redo their website", so it's a replacement.
 
 ## To do
-- Install S&G Core + Client Onboarding, connect the Puppers location, add the zip form to Get a Quote and Home (no test submits).
-- More city pages once the client names the towns.
-- Rank Math meta for Southport: blocked. Rank Math pages say "not allowed" even for our Administrator user, and the editor has no Rank Math panel (?). (About hero focal point set 50%/45%, Dog Parks hero swapped to media 46 Gristle: done 8 Dec.)
+- S&G done 9 Dec: Core 2.2.0 (licence #6), location connected (org 5309) + new token saved, Client Onboarding 1.7.8 (licence #11), zip form `[sng-service-area-checker]` on Get a Quote + Home final CTA. Onboarding mode = Disabled (redirects to S&G for quote/sign-up); Enabled keeps sign-up on-site but takes card details (needs SSL/PCI + POOfessional). Google Ads conversion (WPCode → Header & Footer) now also fires on zip-form submits with a 5-digit zip (9 Dec); the /register click trigger is kept. Not tested with a real submit.
+- City pages built 9 Dec (BSL 72, Leland 73, Oak Island 74; all linked). Oak Island hero = seashells (media 80). Left: Rank Math titles/descriptions once Rank Math access is fixed.
+- Rank Math meta for Southport: blocked (asked Stephen 8 Dec 11:34 PM to check Role Manager; per Brent's rule this is really a question for Brent). Rank Math pages say "not allowed" even for our Administrator user, and the editor has no Rank Math panel (?). (About hero focal point set 50%/45%, Dog Parks hero swapped to media 46 Gristle: done 8 Dec.)
 - Domain-purchase instructions for the client; launch checks (SSL, forms, links, desktop + mobile, speed); client sign-off.
-- (4 Dec reply: sent, 10:04 PM. Towns still unanswered.)
+- (4 Dec reply: sent, 10:04 PM. Towns answered 9 Dec.)
 
-## Blocked
-- **Sweep & Go Core ZIP:** Core isn't on WordPress.org. The App Store emails the download link to support@homeflowsuite.com, which we can't read. **Asked on VA-4035, 8 Dec 11:12 PM + follow-up; waiting for the client.** Fallback if it drags on: copy Core from the PF demo with a download-plugin helper (user said wait for now). Then use Core licence #6 (unbound, see CREDENTIALS.md), install Client Onboarding via Core → Add-ons (needs a new $0 CO licence for this domain), and connect via Core → Locations.
-- S&G licences: Abdullah must get 2 free licences for the demo domain in the App Store ($0 gift card checkout) and pass on the plugin files/keys.
-- Town list from the client.
+## Waiting
+- **Rank Math access:** asked on VA-3857, 9 Dec. Then set titles/descriptions for Southport + 3 town pages.
+- Stephen's feedback on the town pages (VA-4035 reply sent 9 Dec).

@@ -2,6 +2,16 @@
 
 _Newest at the top. Older history: `files/knowledge/claude/VA-3844 build tracker.md` (change log) and `status.md` Done list._
 
+## 2026-12-08 22:00 UTC · Claude · testing kit + inventory
+- **Did:** Added `testing/` (rules, 30-scenario checklist, journey tests, v2 prompt + KB extracted from the setup pack), Next steps in status.md, testing section in AGENTS.md/CLAUDE.md. Filled `inventory/` from KHL.
+- **Changed in account:** nothing (KHL sync is read-only).
+- **Left open:** KHL fresh sync was still running; fields/values/templates not inventoried.
+
+## 2026-12-08 21:43 UTC · Claude · DNS re-check
+- **Did:** Checked live DNS. `_dmarc.reply` is down to one record but is missing `mailto:` in `rua=`. Root `_dmarc.2ndchancecs.com` is still not live, although CRC said it was added. cPanel duplicate SPF/DKIM/MX are harmless (one of each resolves). Drafted a client reply asking CRC to fix both DMARC items.
+- **Changed in account:** nothing.
+- **Left open:** both DMARC fixes (CRC), website publish, client's info@ test, "Test Test" cleanup (needs Abdullah's OK), Domain Configuration switch.
+
 ## 2026-12-08 · Claude · setup
 - **Did:** Created this context pack from the claude.ai project (memory + project files). Copied project files into `files/`. Confirmed in KHL the sub-account is under agency "Credit Repair Cloud" (full control).
 - **Changed in account:** nothing.

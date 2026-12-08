@@ -5,9 +5,9 @@ GoHighLevel agency, white-labelled at app.royalreview.io. Our client is the agen
 ## Contacts and channels
 | Who | Role | Channel |
 |---|---|---|
-| Brent Winterton (very likely) | Agency/HomeFlow owner, our client. Posts in VA-3857 | SmartyPM VA-3857 |
-| Puppers Scoop Squad owner (name ?) | End client. Posts as "Client" in VA-4035 (their sub-account) | SmartyPM VA-4035 |
-| support@homeflowsuite.com | Our Sweep & Go developer account + Sweep & Go App Store login. Added as Staff (Developer) in scooper S&G accounts | Email inbox owned by HomeFlow (?) |
+| Brent Winterton (confirmed 9 Dec: "this is Brent" in VA-4035) | Agency/HomeFlow owner, our client. Posts in VA-3857 | SmartyPM VA-3857 |
+| Stephen, Puppers Scoop Squad owner | End client; Brent named him main contact for VA-4035 (9 Dec). Backend/access questions still go to Brent. Posts as "Client" in VA-4035 (their sub-account) | SmartyPM VA-4035 |
+| support@homeflowsuite.com | Our Sweep & Go developer account + Sweep & Go App Store login. Added as Staff (Developer) in scooper S&G accounts | Shared HomeFlow inbox (Namecheap Private Email, privateemail.com), used by the owner and anyone on HomeFlow clients. We got access 9 Dec (VA-3857); login in CREDENTIALS.md. Ignore mail we didn't request |
 | Abdullah Khalil | Assigned VA (requested by name on VA-4035) | SmartyPM |
 | Muhammad Umer Ramzan | Submitted scope v1 on both tasks | SmartyPM |
 | Umer Mehmood | Posted progress updates on VA-4035 | SmartyPM |

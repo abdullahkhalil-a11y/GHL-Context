@@ -25,7 +25,8 @@
 | `requests.md` | What the client asked for, dated, with source |
 | `decisions.md` | Ground rules and why things are built this way |
 | `log.md` | One entry per work session |
-| `inventory/` | Snapshot of the account — **not synced yet** (see inventory/README.md) |
+| `inventory/` | Snapshot of the account from KHL (first filled 2026-12-08) |
+| `testing/` | **Testing kit:** rules for local test sessions (`README.md`), 30-scenario bot checklist, journey tests, current v2 prompt + KB |
 | `files/` | Copies of the project files: scope PDFs, intake chat, build tracker/plan/audit, Sales Bot v2 setup pack, client package + replies, DNS proof screenshots |
 
 ## Links (Claude artifacts; open while signed in to claude.ai)
@@ -33,6 +34,9 @@
 - Open promises to the client: https://claude.ai/artifact/RAmH82DNy81CHerSEDUGed
 - Combined campaign schedule: https://claude.ai/artifact/RjjV6qEKtMDeADwRKtdb2X
 - 72h campaign pause/resume explainer: https://claude.ai/artifact/LdC2u37wHV9UaGMMjNH4QB
+
+## Testing from this folder (local Claude Code)
+Read `testing/README.md` first. Short version: Sales Bot v2 stays Mode Off and is tested only in "Try your agent" (never Save while testing); no publishing; fake test contacts with Abdullah's phone/email only; no client messages, deletions or CRC actions without Abdullah's OK; KHL for workflow checks, Sonnet subagents for browser work. Record results in `status.md` + `log.md`.
 
 ## Rules (specific to this account)
 1. **Everything stays Draft / Off until the client approves.** Never publish a draft workflow, never set Sales Bot v2 to Auto-Pilot, never switch off the General Support Bot without the client's approval relayed by Abdullah.

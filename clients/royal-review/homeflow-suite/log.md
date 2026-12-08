@@ -1,5 +1,7 @@
 # HomeFlow Suite: log (VA-3857)
 
+- **2026-12-09 (late)** · Reply sent on VA-3857: Puppers progress (S&G Core + Client Onboarding installed, account connected, zip form, 4 town pages) and one ask: fix Rank Math "not allowed" for our admin (Role Manager). Dropped optional questions (onboarding mode, Stephen's dashboard email): Onboarding stays Disabled (S&G-hosted sign-up).
+- **2026-12-09** · Client liked the playbook + kit ("look great"). New rule: ask the agency owner, not end clients, about backend access and settings (he creates each EasyWP server; clients get limited access). He gave us the support@homeflowsuite.com mailbox (privateemail.com) for S&G plugin downloads and licence emails; it's shared, so ignore mail we didn't request.
 - **2026-12-08** · Final playbook written (artifact + PDF), AI prompt and client message attached. Built HomeFlow-Website-Kit.zip in Chrome from the PF demo. Client asked for a shareable copy.
 - **2026-12-03** · Client asked for the full instructional doc (S&G + other CRMs) and set the review-count rule. Playbook paused on Abdullah's request until 8 Dec.
 - **2026-12-01** · Client sent S&G App Store + developer logins and a $0 card. Scooping R Us form and snippet exported (read-only).
