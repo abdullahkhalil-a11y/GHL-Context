@@ -2,6 +2,9 @@
 
 _Newest at the top. One entry per work session._
 
+## 2026-12-09 · Claude · billing fixes (approved by Abdullah)
+- **Changed in account:** W14 first step "Remove Tag (payment-overdue, unpaid)" (added `unpaid`). JJ - Payment Report Form: "Invoice Number (optional)", not required. W18 "Customer SMS: report received" now says "...payment report for {{contact.reported_payment_amount}}..." instead of the invoice number. All via KHL push_patch, read back OK; undo with rollback_push.
+
 ## 2026-12-09 · Claude · calendars/payments/invoicing review
 - **Did:** Read JJ Estimate Visit calendar, W05/W06/W11/W13/W14/W18/W19/W23/W24, Payment Report form, Pay custom values. Findings added to status.md To do.
 - **Changed in account:** nothing.

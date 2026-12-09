@@ -17,12 +17,10 @@ _Last updated: 2026-12-09 (after first KHL sync)_
 - [ ] Optional cleanup, needs approval: A2P funnel, DFU trigger link, "New Employee" and old "JJ Cleaning" conversation agents.
 - [ ] Publish or delete W20 "Meet Maya" announcement (still draft).
 
-- [ ] Fix W14 (Invoice Paid): also remove the `unpaid` tag, so W23 stops when a GHL invoice is marked paid. Needs Abdullah's OK to push.
 - [ ] Confirm Paulo's Google Calendar is connected as a conflict calendar for the JJ Estimate Visit calendar (calendar itself has no linked Google calendar), or Maya can book visits over his real schedule.
 - [ ] JJ Estimate Visit is round robin between Paulo (PHrSaNt4V8PZrpcs39wF) and a second user (g38cBZZAe3kLyZeClTnL). All texts say "Paulo will visit". Confirm who the second user is or make it Paulo only.
 - [ ] Auto-confirm is off on JJ Estimate Visit: confirmation/reminder texts (W06) only go out after Paulo confirms the booking in GHL. Put this in Paulo's walkthrough.
 - [ ] Payment custom values (Zelle, Venmo, Cash App, check payee, verification timeframe) are all "TBD - needed from JJ". No live text uses them today, but the /pay page does.
-- [ ] Payment Report form requires an invoice number; residential customers on the tag-based W23 path may not have one. Consider making it optional.
 - [ ] Andre: record manual payments on desktop (HighLevel mobile app has had a bug recording offline payments without a payment provider).
 
 ## Blocked / waiting on client
@@ -31,6 +29,7 @@ _Last updated: 2026-12-09 (after first KHL sync)_
 - [ ] Test-call time from Mark/Paulo (asked again and acknowledged 9 Dec).
 
 ## Done
+- [x] 2026-12-09 — W14 now removes `unpaid` too (stops W23 when a GHL invoice is paid; W24 then logs "Marked paid"). Payment Report form: invoice number optional. W18 customer SMS now quotes the amount instead of the invoice number. Approved by Abdullah.
 - [x] 2026-12-09 — First KHL sync + inventory written. KHL audit 96/100, no critical issues. Maya call-end → W17 → W02/W04 routing checked: every call reason ends in a Paulo text + email.
 - [x] 2026-08-25 — Audit report delivered (JJ_Cleaning_Audit.docx).
 - [x] 2026-10-10 — Transfer line 478-500-3090 bought, assigned to Paulo, set as Maya's transfer number.

@@ -15,7 +15,7 @@ _Synced: 2026-12-09 14:40 UTC from location qhQNvBCiKqzD8ZYd9HdR (KHL subaccount
 | JJ \| W 11 \| Won – Add to Crew Schedule | published | Stage changed | Won → schedule | 01a12d6f-5a05-718f-9b6c-a9c540b2d514 |
 | JJ \| W 12 \| Opportunity Lost | published | Opportunity status | Lost handling | 01a12d6f-5c96-744e-9236-301deb3726cc |
 | JJ \| W 13 \| Billing – Payment Reminders | published | Invoice sent | Commercial: 1 overdue reminder + alert; residential: 3 SMS+emails, then SMS Andre+Paulo + task. Stops if payment-reported-pending | 01a12d6f-4ed6-738f-98b5-ccb28fb9765a |
-| JJ \| W 14 \| Billing – Invoice Paid | published | Invoice paid | Payment cleanup | 01a12d6f-2bcf-7301-8990-ae4b15ef047d |
+| JJ \| W 14 \| Billing – Invoice Paid | published | Invoice paid | Removes payment-overdue + unpaid + payment-reported-pending; residential → send review request tag | 01a12d6f-2bcf-7301-8990-ae4b15ef047d |
 | JJ \| W 15 \| Review Request | published | Tag added: job completed / send review request | Review request, 2 follow-up emails (skips negative feedback) | 01a12d6f-3d56-771b-aa3f-8bbb730a5f81 |
 | JJ \| W 16 \| Negative Feedback Submitted | published | Form submitted | Negative feedback alert | 01a12d6f-3ab0-769f-9472-e37cea6fd05a |
 | JJ \| W 17 \| Voice AI – Post-Call Router | published | none (Maya call-end workflow) | Wait 1 min, tag jj-voiceai, route by Call Reason → W04 / W02 / else SMS+email Paulo + customer SMS | 01a12d6f-5f18-748a-a2c2-21fdb585ae3c |
