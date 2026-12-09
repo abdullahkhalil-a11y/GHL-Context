@@ -10,8 +10,8 @@
 | Sub-account | The Poop Fairies (?) (assumed to have its own Royal Review sub-account, like other scooper clients; not checked) |
 | Location ID | (?) |
 | Business type | Pet waste removal (pooper scooper), Fresno / Clovis area, CA. Uses Sweep & Go. |
-| Main goal of the build | HomeFlow WordPress website. Started as the VA-3857 demo/test; on 2026-12-08 she agreed to a full build, which goes on a new task once she pays (?) |
-| Client contact / channel | Via the agency owner in SmartyPM (VA-3857 for now); we don't talk to her directly |
+| Main goal of the build | Launch her HomeFlow WordPress website on thepoopfairies.com (task VA-4178, from 2026-12-09; started as the VA-3857 demo) |
+| Client contact / channel | Jennifer (owner), SmartyPM task VA-4178 (log PF hours there). Brent set the task up; backend/access questions still go to Brent |
 | Type | Custom app: WordPress site on EasyWP (plus GHL sub-account ?) |
 
 ## Files in this folder

@@ -1,10 +1,21 @@
 # The Poop Fairies: requests
 
+## R-008 · 2026-12-09 · Guide Jennifer to connect her domain
+- Source: SmartyPM VA-3857 chat (Brent, 5:44 AM, with EasyWP "Domain on another provider" screenshot)
+- Asked: guide her through connecting her website whenever she's ready.
+- Notes: records from the screenshot: ALIAS @ → ingress-florina.easywp.com, CNAME www → thepoopfairies.com. Step-by-step message drafted (Squarespace steps + A-record fallback + "don't touch MX/TXT"). SSL may need checking first.
+- Status: in progress (message ready to post on VA-4178)
+
+## R-007 · 2026-12-09 · Use V2 as the homepage
+- Source: SmartyPM VA-3857 chat (Brent, 5:46 AM)
+- Asked: she chose V2 of the homepage (the one with the form).
+- Status: done (2026-12-09)
+
 ## R-006 · 2026-12-08 · Build her real website
 - Source: SmartyPM VA-3857 chat
 - Asked: she agreed to have the full website built; the client will create a new task once she pays.
 - Notes: work goes on that new task, not VA-3857.
-- Status: new (waiting on task number)
+- Status: in progress (task VA-4178 created 2026-12-09)
 
 ## R-005 · 2026-12-02 · Sweep & Go zip form on a "Version 2" home page
 - Source: SmartyPM chat

@@ -4,7 +4,7 @@
 - Source: SmartyPM VA-4035 chat (Stephen, 1:12-1:29 AM)
 - Asked: pages for Southport, Boiling Spring Lakes, Leland and Oak Island. Oak Island ("OKI") page photo: the seashells beach shot (HABE-seashells-r-evans-2590724498.jpg), with the dock/water-tower shot (OKI pic.jpg) as the other option.
 - Notes: Southport exists (id 60). Built BSL 72, Leland 73, Oak Island 74 under Service Areas, all cross-linked. Oak Island hero = seashells (media 80).
-- Status: done (Rank Math meta pending, blocked)
+- Status: done (Rank Math meta set 2026-12-09)
 
 ## R-007 · 2026-12-08 · Update the Sweep & Go plugins (urgent)
 - Source: SmartyPM VA-4035 chat; S&G email forwarded to support@homeflowsuite.com
