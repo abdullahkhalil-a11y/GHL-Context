@@ -17,6 +17,14 @@ _Last updated: 2026-12-09 (after first KHL sync)_
 - [ ] Optional cleanup, needs approval: A2P funnel, DFU trigger link, "New Employee" and old "JJ Cleaning" conversation agents.
 - [ ] Publish or delete W20 "Meet Maya" announcement (still draft).
 
+- [ ] Fix W14 (Invoice Paid): also remove the `unpaid` tag, so W23 stops when a GHL invoice is marked paid. Needs Abdullah's OK to push.
+- [ ] Confirm Paulo's Google Calendar is connected as a conflict calendar for the JJ Estimate Visit calendar (calendar itself has no linked Google calendar), or Maya can book visits over his real schedule.
+- [ ] JJ Estimate Visit is round robin between Paulo (PHrSaNt4V8PZrpcs39wF) and a second user (g38cBZZAe3kLyZeClTnL). All texts say "Paulo will visit". Confirm who the second user is or make it Paulo only.
+- [ ] Auto-confirm is off on JJ Estimate Visit: confirmation/reminder texts (W06) only go out after Paulo confirms the booking in GHL. Put this in Paulo's walkthrough.
+- [ ] Payment custom values (Zelle, Venmo, Cash App, check payee, verification timeframe) are all "TBD - needed from JJ". No live text uses them today, but the /pay page does.
+- [ ] Payment Report form requires an invoice number; residential customers on the tag-based W23 path may not have one. Consider making it optional.
+- [ ] Andre: record manual payments on desktop (HighLevel mobile app has had a bug recording offline payments without a payment provider).
+
 ## Blocked / waiting on client
 - [ ] Names of crews 6 and 7 — waiting for Mark.
 - [ ] Contact email or phone for each of the 25 commercial properties (list sent 20 Nov) — waiting for Mark.

@@ -2,6 +2,10 @@
 
 _Newest at the top. One entry per work session._
 
+## 2026-12-09 · Claude · calendars/payments/invoicing review
+- **Did:** Read JJ Estimate Visit calendar, W05/W06/W11/W13/W14/W18/W19/W23/W24, Payment Report form, Pay custom values. Findings added to status.md To do.
+- **Changed in account:** nothing.
+
 ## 2026-12-09 · Claude · first sync + config check (R-006)
 - **Did:** First KHL sync (location qhQNvBCiKqzD8ZYd9HdR), wrote `inventory/`. Ran KHL basic audit: 96/100, 0 critical. Read Maya's config and W02/W04/W05/W13/W17/W21/W23/W24. Checked W17's branch values match Maya's Call Reason / Call Outcome values (OR conditions, all match). Every path sends Paulo a text and an email, so the ring-out test should show both.
 - **Found:** Maya no longer transfers calls (prompt "Never transfer a call", no transfer action; agent edited 29 Nov). map.md said she transfers to 478-500-3090; map fixed. Leftover agents/funnel/trigger link listed in map Gotchas. 533 contacts + `import-nov-2026` tag suggest the import is done.
