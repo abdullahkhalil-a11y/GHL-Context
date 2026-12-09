@@ -17,7 +17,7 @@ GoHighLevel agency, white-labelled at app.buzhive.com. Our client is the agency 
 | Projects Team (bot) | Intake/estimates; team works Mon-Fri 9-5 Central | SmartyPM |
 
 ## Account facts
-- Agency URL: app.buzhive.com (we reach it through Abdullah's Chrome; KHL access was not connected in the Dec 2 session (?)).
+- Agency URL: app.buzhive.com (we reach it through Abdullah's Chrome; KHL is connected with full control as of 9 Dec).
 - JJ sub-account has a 1.5x phone markup set in Agency View.
 - VA-2741 is on **Boost** (1.5x hours) since 2 Sep.
 

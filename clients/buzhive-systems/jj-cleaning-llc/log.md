@@ -2,6 +2,12 @@
 
 _Newest at the top. One entry per work session._
 
+## 2026-12-09 · Claude · first sync + config check (R-006)
+- **Did:** First KHL sync (location qhQNvBCiKqzD8ZYd9HdR), wrote `inventory/`. Ran KHL basic audit: 96/100, 0 critical. Read Maya's config and W02/W04/W05/W13/W17/W21/W23/W24. Checked W17's branch values match Maya's Call Reason / Call Outcome values (OR conditions, all match). Every path sends Paulo a text and an email, so the ring-out test should show both.
+- **Found:** Maya no longer transfers calls (prompt "Never transfer a call", no transfer action; agent edited 29 Nov). map.md said she transfers to 478-500-3090; map fixed. Leftover agents/funnel/trigger link listed in map Gotchas. 533 contacts + `import-nov-2026` tag suggest the import is done.
+- **Changed in account:** nothing.
+- **Left open:** transfer decision (Abdullah), test call time / crew names / commercial contacts (Mark).
+
 ## 2026-12-09 · Abdullah · client exchange (R-006)
 - **Did:** Mark asked what "let one call ring out to Maya" meant. Abdullah explained Maya is the AI phone assistant on the business line, and asked for a test call from another phone, letting it ring out to Maya, then to send the time so he can confirm Paulo got the text and email. Mark: "got it, thanks". Abdullah: "Sounds good, thanks Mark!"
 - **Changed in account:** nothing.

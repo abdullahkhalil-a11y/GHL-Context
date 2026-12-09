@@ -1,6 +1,6 @@
 # Inventory (generated — do not hand-edit)
 
-**Not synced yet.** Location ID unknown (?).
+Last synced 2026-12-09 via KHL. Location ID qhQNvBCiKqzD8ZYd9HdR.
 
 These files are a snapshot of what's in the account, regenerated on every sync.
 Each file starts with: `_Synced: YYYY-MM-DD HH:MM from location <LOCATION_ID>_`

@@ -8,7 +8,7 @@
 |---|---|
 | Agency | Buzhive Systems (app.buzhive.com) |
 | Sub-account | JJ Cleaning LLC |
-| Location ID | (?) |
+| Location ID | qhQNvBCiKqzD8ZYd9HdR (KHL subaccount 01a12d6d-7f04-72ab-a236-d63cb0654107, full control) |
 | SmartyPM task | VA-2741 "Audit and Rescue JJ Cleaning LLC GHL Subaccount" (Boost) |
 | Business type | Residential + commercial cleaning, 7 crews |
 | Main goal of the build | Audit, repair, simplify and finish the existing system so Paulo and Andre actually use it: Maya AI calls, follow-up, scheduling, invoicing |
@@ -30,7 +30,7 @@
 
 ### Before you start
 1. Read `map.md`, `status.md`, and the newest entries in `requests.md` and `log.md`.
-2. The inventory has never been synced. Sync it before you change anything (see below).
+2. Re-sync the inventory before you change anything (first sync 2026-12-09; see below).
 3. Confirm the task against `requests.md`. If the request isn't in there, add it before you build.
 
 ### While you work

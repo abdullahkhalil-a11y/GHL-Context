@@ -1,6 +1,6 @@
 # Status — JJ Cleaning LLC
 
-_Last updated: 2026-12-09_
+_Last updated: 2026-12-09 (after first KHL sync)_
 
 ## In progress
 - [ ] Live test on the real number: a call to 404-447-7749 that Paulo lets ring out to Maya; Paulo should get the text + email. Explained to Mark on 9 Dec; he acknowledged ("got it, thanks"). Waiting for the call time.
@@ -10,9 +10,12 @@ _Last updated: 2026-12-09_
 - [ ] Create the last 2 crew users once Mark sends the names.
 - [ ] Commercial invoice reminders once contacts arrive.
 - [ ] Run the PASS/FAIL go-live checklist (close-out plan) and the Paulo/Andre walkthrough.
-- [ ] Controlled import of ~400 existing customers (status ?).
+- [ ] Confirm the ~400 customer import is done (533 contacts and an `import-nov-2026` tag exist).
 - [ ] Decide on porting 404-447-7749 vs keeping forwarding (?).
-- [ ] First KHL/inventory sync of this sub-account.
+
+- [ ] Decide: Maya currently never transfers (changed 29 Nov). Keep take-a-message, or restore the 478-500-3090 transfer? (Abdullah)
+- [ ] Optional cleanup, needs approval: A2P funnel, DFU trigger link, "New Employee" and old "JJ Cleaning" conversation agents.
+- [ ] Publish or delete W20 "Meet Maya" announcement (still draft).
 
 ## Blocked / waiting on client
 - [ ] Names of crews 6 and 7 — waiting for Mark.
@@ -20,6 +23,7 @@ _Last updated: 2026-12-09_
 - [ ] Test-call time from Mark/Paulo (asked again and acknowledged 9 Dec).
 
 ## Done
+- [x] 2026-12-09 — First KHL sync + inventory written. KHL audit 96/100, no critical issues. Maya call-end → W17 → W02/W04 routing checked: every call reason ends in a Paulo text + email.
 - [x] 2026-08-25 — Audit report delivered (JJ_Cleaning_Audit.docx).
 - [x] 2026-10-10 — Transfer line 478-500-3090 bought, assigned to Paulo, set as Maya's transfer number.
 - [x] 2026-11-12 — Fixed "Maya answers her own transfer" (removed 404 from Business Phone).
