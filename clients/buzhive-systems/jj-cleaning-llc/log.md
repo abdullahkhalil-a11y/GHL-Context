@@ -2,6 +2,11 @@
 
 _Newest at the top. One entry per work session._
 
+## 2026-12-09 · Abdullah · client exchange (R-006)
+- **Did:** Mark asked what "let one call ring out to Maya" meant. Abdullah explained Maya is the AI phone assistant on the business line, and asked for a test call from another phone, letting it ring out to Maya, then to send the time so he can confirm Paulo got the text and email. Mark: "got it, thanks". Abdullah: "Sounds good, thanks Mark!"
+- **Changed in account:** nothing.
+- **Left open:** test call time, last 2 crew names, contacts for the 25 commercial properties (all with Mark).
+
 ## 2026-12-08 · Claude · move-in
 - **Did:** Created this context pack from the Claude project (intake transcript, SmartyPM chat to 16 Nov, project notes, Dec 2 session). Drafted a clarification to Mark about the ring-out test call.
 - **Changed in account:** nothing.

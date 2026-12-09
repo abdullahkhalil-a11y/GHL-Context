@@ -1,9 +1,9 @@
 # Status — JJ Cleaning LLC
 
-_Last updated: 2026-12-08_
+_Last updated: 2026-12-09_
 
 ## In progress
-- [ ] Live test on the real number: a call to 404-447-7749 that Paulo lets ring out to Maya; Paulo should get the text + email. Mark didn't understand the 8 Dec ask; clarification reply drafted 8 Dec.
+- [ ] Live test on the real number: a call to 404-447-7749 that Paulo lets ring out to Maya; Paulo should get the text + email. Explained to Mark on 9 Dec; he acknowledged ("got it, thanks"). Waiting for the call time.
 - [ ] Andre connects crew calendars, starting with Crew Joseph, using the Dec 2 steps.
 
 ## To do
@@ -17,7 +17,7 @@ _Last updated: 2026-12-08_
 ## Blocked / waiting on client
 - [ ] Names of crews 6 and 7 — waiting for Mark.
 - [ ] Contact email or phone for each of the 25 commercial properties (list sent 20 Nov) — waiting for Mark.
-- [ ] Test-call time from Mark/Paulo.
+- [ ] Test-call time from Mark/Paulo (asked again and acknowledged 9 Dec).
 
 ## Done
 - [x] 2026-08-25 — Audit report delivered (JJ_Cleaning_Audit.docx).

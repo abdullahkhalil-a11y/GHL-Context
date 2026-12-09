@@ -5,7 +5,7 @@ _Newest at the top. Full text in `../sources/`._
 ## R-006 · 2026-10-06 · PASS/FAIL go-live checklist
 - **Source:** SmartyPM VA-2741, Mark 6 Oct
 - **Asked:** Real-world tests of transfer + no-answer, forwarding on the real number, W13/W14 with a test invoice, and documented end-to-end tests of each journey (Maya call, SMS inquiry, request form, estimate visit, pricing handoff, existing-customer issue, missed transfer, quote follow-up, Won/add to crew schedule, payment/reminder/review) with a PASS/FAIL list.
-- **Status:** in progress
+- **Status:** in progress. 9 Dec: Mark agreed to run the ring-out test call on 404-447-7749 and send the time.
 
 ## R-005 · 2026-10-07 · Paulo carries only his own phone
 - **Source:** VA-2741, Mark 7 Oct
