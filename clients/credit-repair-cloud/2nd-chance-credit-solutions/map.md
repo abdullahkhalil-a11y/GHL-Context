@@ -69,3 +69,10 @@ Needs Onboarding = No → Onboarding Complete (stops reminders)
 - A2P custom value says "Business Management Consultant" (doesn't match credit repair). Noticed, not ours.
 - GHL "No Data" on the domain verify page is a loading glitch: open via card ⋯ > Verify domain and wait ~20s.
 - Inbound email to the reply subdomain creates contacts, and CRC-style automations can tag them `client` (happened 8 Dec).
+
+## Calendars & booking links (checked 2026-12-09 via KHL synced copy of 8 Dec 21:51 UTC)
+| Calendar | GHL ID | Booking URL | For |
+|---|---|---|---|
+| Referral Consultation (slug referral-consultation-KFCrl) | PIGmN6YuFW1GtREqEAXl | https://go.getcredithelpnow.com/widget/booking/PIGmN6YuFW1GtREqEAXl | Prospects: optional free consultation with Neil. Belongs in the 14-day campaign |
+| Schedule Onboarding Call (slug starts "bookwithusplumbing…") | VDOtSQAsfKCFFMHRABtp | .../widget/booking/VDOtSQAsfKCFFMHRABtp (same domain assumed) | Signed clients only; redirects to secureclientaccess.com |
+- Hamza's 14-Day emails Day 0 + Day 7 use `{{custom_values.prospect_booking_link}}`; its value is still the placeholder `[Booking URL]`. SMS touches and Day 3/11 emails have no booking link.

@@ -2,6 +2,11 @@
 
 _Newest at the top. Older history: `files/knowledge/claude/VA-3844 build tracker.md` (change log) and `status.md` Done list._
 
+## 2026-12-09 · Abdullah (logged by Claude) · email domain live
+- **Did:** Made reply.2ndchancecs.com the Default Dedicated Domain (sender Neil Mustafa <info@2ndchancecs.com>). Test send via the 30-Day Email workflow: inbox, mailed/signed-by reply.2ndchancecs.com, reply-to info@reply.2ndchancecs.com. Replied to the client's "where do we go from here" with next steps. Looked up calendars for Hamza: 14-day campaign should use Referral Consultation (see map.md).
+- **Changed in account:** Email Services default domain; Abdullah's test contact added to "New Lead - 30-Day Email Nurturing Sequence".
+- **Left open:** reply test into Conversations; remove test contact from the workflow; recheck root DMARC Thu/Fri (CRC says saved); prospect_booking_link; website (CRC).
+
 ## 2026-12-08 22:00 UTC · Claude · testing kit + inventory
 - **Did:** Added `testing/` (rules, 30-scenario checklist, journey tests, v2 prompt + KB extracted from the setup pack), Next steps in status.md, testing section in AGENTS.md/CLAUDE.md. Filled `inventory/` from KHL.
 - **Changed in account:** nothing (KHL sync is read-only).
